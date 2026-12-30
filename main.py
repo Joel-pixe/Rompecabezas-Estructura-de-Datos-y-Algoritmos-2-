@@ -14,9 +14,6 @@ contenedorBotones.pack(pady = 20)
 botonJugar = ctk.CTkButton(contenedorBotones, text = "Jugar")
 botonJugar.pack()
 
-botonAutomatico = ctk.CTkButton(contenedorBotones, text = "Automatico")
-botonAutomatico.pack()
-
 botonConfiguracion = ctk.CTkButton(contenedorBotones, text = "Configuración")
 botonConfiguracion.pack()
 
